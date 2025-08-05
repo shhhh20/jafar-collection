@@ -1,0 +1,59 @@
+.se{
+    background-color: aliceblue;
+    margin: 20px;
+    width: 300px;
+    height: 350px;
+}
+.container{
+    display: flex;
+}
+body{
+    background-color:aqua;
+    background-image: url(background.jpg);
+    background-position: center;
+    background-size: cover;
+    color: red;
+}
+.dd.car1{
+    background-image: url(black\ tyt\ rear.jpg);
+    background-position: center;
+    background-size: cover;
+    width: 300px;
+    height: 200px;
+}
+.dd.car2{
+    background-image: url(h\ white.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.dd.car3{
+    background-image: url(h\ rear.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.dd.car4{
+    background-image: url(ja.jpg);
+     background-position: center;
+    background-size: cover;
+}
+.dd{
+    width: 300px;
+    height: 200px;
+    background-color: brown;
+}
+fieldset{
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background: linear-gradient(black,purple)
+
+}
+.se:hover{
+    background-color: black;
+    transition: ease-out;
+    transition-duration: 0.3s;
+    
+}
+.jafar{
+    background-color: black;
+
+}
